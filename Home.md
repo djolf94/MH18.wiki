@@ -2,7 +2,7 @@
 kada hocemo da prosledimo event u Vue-u kao za native JS
 
 
-Modifajeri:
+### Modifajeri:
 `<p v-on:click.stop="metod()">`
 stopiramo propagiranje na gore kroz dom stablo (inace da smo imali jos jedan div oko ovog <p> i u okviru njega bi mogli da uvatimo click event)
 
