@@ -55,14 +55,25 @@ sadrzaj fajla
 ### Event
 
 `const EventEmitter = require('events'); //vraca EventEmitter klasu`
+
 `const emitter = new EventEmitter(); //pravimo objekat klase EventEmitter`
+
 `//pravimo listener`
+
 `//umesto on moze i addListener isto je`
+
 `//redosled emitera i listenera je bitan (ne moze prvo emit ofc)`
+
 `emitter.on('messageLogged', function() {`
+
     `console.log('Listener called');`
+
 `}),`
+
 `setTimeout(function() {`
+
     `//emitovali smo event`
+
     `emitter.emit('messageLogged');`
+
 `}, 2000);`
