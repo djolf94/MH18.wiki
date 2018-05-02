@@ -23,6 +23,50 @@ Imamo za hvatanje odredjenog unetog slova, ili ako je page down itd...
 ovo sad radi samo ako pritisnemo shift i space u isto vreme
 
 ## MongoDB
+`show dbs` izlistava sve bazepodataka
+`use myDB` pravi novu bazu myDB i prebacuje se na nju
+`db` kaze vam u kojoj ste bazi trenutno
+
+primer:
+`{`
+    `firstName: "John",`
+    `lastName: "Doe",`
+    `memberships: ["mem1", "mem2"],`
+    `address: {`
+        `street: "4 main st",`
+        `city: "Boston"`
+    `}`
+    `contacts: [`
+        `{`
+            `name: "Brad", `
+            `relationship: "frien"`
+         `}`
+    `]`
+`}`
+
+kreiranje usera:
+`db.createUser({`
+`    user:"djole",`
+`    pwd: "1234",`
+`    roles: ["readWrite", "dbAdmin"]`
+`});`
+
+pravljenje kolekcije (to je za mongo kao tabela za SQL):
+`db.createCollection('customers');`
+
+lista svih kolekcija iz baze:
+`show collections`
+
+dodavanje redova (torki, objekata) u kolekciju:  
+`db.customers.insert({firstName: "John", lastName: "Doe"});`
+// ovde samo pravi id, nema potrebe kao u SQL da se podesava primary key, unique, auto increment itd...
+
+moze i vise odjednom (takodje, ne moraju da imaju ista polja kao u SQL):
+`db.customers.insert([{firstName: "Brad", lastName: "Pitt"}, {firstName: "Josh", lastName: "Brolin", roles:"Thanos and Cable"}]);`
+
+izlistava sve redove iz kolekcije:
+`db.customers.find();`
+
 
 ## EXPRESS
 pravljenje app
