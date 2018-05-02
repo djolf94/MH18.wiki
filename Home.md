@@ -57,7 +57,7 @@ pravljenje kolekcije (to je za mongo kao tabela za SQL):
 lista svih kolekcija iz baze:
 `show collections`
 
-dodavanje redova (torki, objekata) u kolekciju:  
+dodavanje redova (torki, objekata) u kolekciju:
 `db.customers.insert({firstName: "John", lastName: "Doe"});`
 // ovde samo pravi id, nema potrebe kao u SQL da se podesava primary key, unique, auto increment itd...
 
