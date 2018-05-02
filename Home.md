@@ -22,6 +22,24 @@ Imamo za hvatanje odredjenog unetog slova, ili ako je page down itd...
 `v-on:keyup.shift.space` modifajer keys: ctrl, shift, alt         key modifajers: sve ostalo
 ovo sad radi samo ako pritisnemo shift i space u isto vreme
 
+## EXPRESS
+pravljenje app
+`const express =  require('express'); //vraca f-ju`
+`const app = express(); //po konvenciji promenljivu nazivamo app`
+
+listener:
+`app.listen(port, () => console.log('Listening on port ' + port));`
+
+vracamo kurs sa trazenim id-jem:
+`// /api/courses/1`
+`app.get('/api/courses/:id', (req, res) => {`
+`    res.send(req.params.id);`
+`});`
+
+
+
+
+
 ## NODE
 
 eksportovanje iz modula
