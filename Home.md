@@ -22,6 +22,8 @@ Imamo za hvatanje odredjenog unetog slova, ili ako je page down itd...
 `v-on:keyup.shift.space` modifajer keys: ctrl, shift, alt         key modifajers: sve ostalo
 ovo sad radi samo ako pritisnemo shift i space u isto vreme
 
+## MongoDB
+
 ## EXPRESS
 pravljenje app
 `const express =  require('express'); //vraca f-ju`
