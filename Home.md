@@ -1,3 +1,5 @@
+## VUE
+
 `v-on:click="coordinates($event)" ` 
 kada hocemo da prosledimo event u Vue-u kao za native JS
 
@@ -19,3 +21,14 @@ Imamo za hvatanje odredjenog unetog slova, ili ako je page down itd...
 
 `v-on:keyup.shift.space` modifajer keys: ctrl, shift, alt         key modifajers: sve ostalo
 ovo sad radi samo ako pritisnemo shift i space u isto vreme
+
+## NODE
+
+isparsijamo putanju, ime, ekstenziju iz imena fajla
+`const path = require('path');`
+`var pathObject = path.parse(__filename);`
+
+slobodna memorija na sistemu
+`const os = require('os');`
+`var freeMemory = os.freemem();`
+
