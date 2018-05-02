@@ -24,6 +24,17 @@ ovo sad radi samo ako pritisnemo shift i space u isto vreme
 
 ## NODE
 
+eksportovanje iz modula
+`function log(message) {`
+  `//send an HTTP request`
+  `return message;`
+`}`
+`module.exports.logovanje = log;`
+
+u drugom modulu onda pozivamo sa:
+`const log = require('./logger.js');`
+`console.log(log.logovanje('poruka'));`
+
 isparsijamo putanju, ime, ekstenziju iz imena fajla
 `const path = require('path');`
 `var pathObject = path.parse(__filename);`
@@ -32,3 +43,26 @@ slobodna memorija na sistemu
 `const os = require('os');`
 `var freeMemory = os.freemem();`
 
+sadrzaj fajla
+`const fs = require('fs');`
+`fs.readdir('./', function(err, files){`
+    `if`
+        `(err) console.log('Error', err);`
+    `else`
+        `console.log('Result', files);`
+`})`;
+
+### Event
+
+`const EventEmitter = require('events'); //vraca EventEmitter klasu`
+`const emitter = new EventEmitter(); //pravimo objekat klase EventEmitter`
+`//pravimo listener`
+`//umesto on moze i addListener isto je`
+`//redosled emitera i listenera je bitan (ne moze prvo emit ofc)`
+`emitter.on('messageLogged', function() {`
+    `console.log('Listener called');`
+`}),`
+`setTimeout(function() {`
+    `//emitovali smo event`
+    `emitter.emit('messageLogged');`
+`}, 2000);`
