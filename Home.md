@@ -67,6 +67,12 @@ moze i vise odjednom (takodje, ne moraju da imaju ista polja kao u SQL):
 izlistava sve redove iz kolekcije:
 `db.customers.find();`
 
+lep vizuelni ispis:
+`db.customers.find().pretty();`
+
+izmena postojeceg reda:
+`db.customers.update({_id: ObjectId("5aead59474117d9859373b0a")}, {firstName: "Bred", lastName: "Pit", roles: "Bendzamin Baton"});`
+
 
 ## EXPRESS
 pravljenje app
