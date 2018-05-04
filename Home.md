@@ -72,7 +72,12 @@ lep vizuelni ispis:
 
 izmena postojeceg reda:
 `db.customers.update({_id: ObjectId("5aead59474117d9859373b0a")}, {firstName: "Bred", lastName: "Pit", roles: "Bendzamin Baton"});`
+// moraju da se navedu svi atriuti iako se ne menjaju
 
+`db.customers.update({_id: ObjectId("5aead59474117d9859373b0a")}, {firstName: "Bred", lastName: "Pit", roles: "Bendzamin Baton"}, {upsert: true});` //dodaje ako vec ne postoji
+
+brisanje iz kolekcije:
+`db.customers.remove({_id: ObjectId("5aead59474117d9859373b0b")});`
 
 ## EXPRESS
 pravljenje app
