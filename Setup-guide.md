@@ -3,9 +3,9 @@
 
 1. npm install u oba direktorijuma
 
-2. instalirati mongodb
+2. instalirati mongodb i nodemon
 
-3. pokrenuti ga i napraviti bazu bookstore sa 
+3. pokrenuti mongodb i napraviti bazu bookstore sa 
     use bookstore 
 
 4. napraviti usera  
@@ -14,4 +14,10 @@
 5. napraviti kolekciju users
     db.createCollection('users');
 
-i to je to 😄♠️ 
+6. pokrenuti mongodb ako nije pokrenut
+
+7. pokrenuti server sa nodemon app.js
+
+8. pokrenuti klijenta sa npm run dev 
+
+😄 
